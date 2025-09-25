@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Webpage Layout</title>
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 10px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+            border-radius: 4px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: #e6f2ff;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Default background color */
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        figure {
+            margin: 0;
+            flex: 1 1 200px;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: #333;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .gallery {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Media query for devices smaller than 600px */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Nature Website</h1>
+        <p>Sharing my love for the natural world</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="main">
+        <h2>Main Content Area</h2>
+        <p>This is where I add paragraphs, images, videos, tables, or any other content about nature.</p>
+    </div>
+    <table border="1">
+        <caption>My Favorite Nature Spots</caption>
+        <tr>
+            <th>Place</th>
+            <th>Why I Like It</th>
+            <th>Best Season</th>
+        </tr>
+        <tr>
+            <td>Mountains</td>
+            <td>Peaceful, fresh air, amazing views</td>
+            <td>Summer</td>
+        </tr>
+        <tr>
+            <td>River</td>
+            <td>Relaxing sound of flowing water</td>
+            <td>Spring</td>
+        </tr>
+        <tr>
+            <td>Forest</td>
+            <td>Shady, green, and full of life</td>
+            <td>Autumn</td>
+        </tr>
+        <tr>
+            <td>Beach</td>
+            <td>Sunset views, calming waves</td>
+            <td>Summer</td>
+        </tr>
+    </table>
+    <h2>Image Gallery</h2>
+
+    <div class="gallery">
+        <figure>
+            <img src="https://cdn.i-scmp.com/sites/default/files/images/methode/2018/12/07/ac874da4-f455-11e8-bbe8-afaa0960a632_1280x720_101300.jpg"
+                alt="Pamir Mountains">
+            <figcaption>Peaceful Mountains</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://silkadv.com/sites/default/files/Tajikistan/Priroda/Gorno_Badahshan_obl/Gunt_river/0_1_img_0350-min.jpg"
+                alt="Gund River">
+            <figcaption>Relaxing River</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOXDBJFzzbVaQac5uwUboF_HckL7gwrC-dvA&s"
+                alt="Green Forest">
+            <figcaption>Shady Forest</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOwteZfciS5snQDFpJqoHnSMFjj9dcRWUuoA&s"
+                alt="Sunset in Nature">
+            <figcaption>Beautiful Sunset</figcaption>
+        </figure>
+    </div>
+
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .gallery figure {
+            flex: 1 1 200px;
+            /* each figure minimum 200px, flexible */
+            text-align: center;
+            margin: 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+    </style>
+    <main>
+        <section>
+            <h2>About Nature</h2>
+            <p>I have always been fond of nature. The sound of birds, the rustling of leaves, and the beauty of
+                landscapes never fail to inspire me.</p>
+            <p>Nature is a place to relax, reflect, and reconnect with oneself.</p>
+        </section>
+
+        <section>
+            <h2> Explore the Pamir Mountains</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.919476786819!2d72.0000!3d39.0000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d4b8b8b8b8b8b8b%3A0x8b8b8b8b8b8b8b8b!2sPamir%20Mountains!5e0!3m2!1sen!2sus!4v1694180000000"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <h2>Learn More About the Pamir Mountains</h2>
+            <button id="openModal">Click to Open Modal</button>
+
+            <!-- Modal Structure -->
+            <div id="myModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h3>Pamir Mountains Facts</h3>
+                    <p>The Pamir Mountains are known as the "Roof of the World" and are home to stunning landscapes,
+                        rivers, and diverse wildlife. They are located in Central Asia, mostly in Tajikistan.</p>
+                </div>
+            </div>
+
+            <style>
+                /* Modal background */
+                .modal {
+                    display: none;
+                    /* Hidden by default */
+                    position: fixed;
+                    z-index: 1000;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    overflow: auto;
+                    background-color: rgba(0, 0, 0, 0.5);
+                    /* semi-transparent background */
+                }
+
+                /* Modal content box */
+                .modal-content {
+                    background-color: #fefefe;
+                    margin: 15% auto;
+                    /* centered vertically and horizontally */
+                    padding: 20px;
+                    border-radius: 10px;
+                    width: 80%;
+                    max-width: 500px;
+                }
+
+                /* Close button */
+                .close {
+                    color: #aaa;
+                    float: right;
+                    font-size: 28px;
+                    font-weight: bold;
+                    cursor: pointer;
+                }
+
+                .close:hover {
+                    color: #000;
+                }
+
+                /* Button styling */
+                button {
+                    padding: 10px 15px;
+                    background-color: #4CAF50;
+                    color: white;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+
+                button:hover {
+                    background-color: #45a049;
+                }
+            </style>
+
+            <script>
+                const modal = document.getElementById("myModal");
+                const btn = document.getElementById("openModal");
+                const span = document.querySelector(".close");
+
+                // Open the modal
+                btn.onclick = () => modal.style.display = "block";
+
+                // Close the modal when clicking the "x"
+                span.onclick = () => modal.style.display = "none";
+
+                // Close the modal if user clicks outside of it
+                window.onclick = (event) => {
+                    if (event.target === modal) {
+                        modal.style.display = "none";
+                    }
+                };
+            </script>
+
+        </section>
+
+        <section>
+            <h2>Listen to Nature Sounds</h2>
+            <audio controls>
+                <source src="C:\Users\adolat.gharibshoeva\Downloads\spring-forest-nature-332842.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Watch Nature Video</h2>
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/SkGKkqffeUQ?autoplay=1&controls=1&mute=1" frameborder="0"
+                allow="autoplay; encrypted-media; clipboard-write; accelerometer; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+    </main>
+
+    <h2>Download Nature Guide</h2>
+    <p>Click the link below to download our free PDF guide about the Pamir Mountains and local flora:</p>
+
+    <a href="C:\Users\adolat.gharibshoeva\Desktop\pamir nature.pdf" download="Pamir_Nature_Guide.pdf">
+        Download the Pamir Nature Guide
+    </a>
+    <style>
+        a {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        a:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+
+    <h2>Follow Us on Social Media</h2>
+
+    <p>
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+    </p>
+
+    <footer>
+        <p>&copy; 2025 My Nature Website. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

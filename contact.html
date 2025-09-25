@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 10px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+            border-radius: 4px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: #e6f2ff;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Default background color */
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        figure {
+            margin: 0;
+            flex: 1 1 200px;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: #333;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .gallery {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Media query for devices smaller than 600px */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Nature Website</h1>
+        <p>Sharing my love for the natural world</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <h2>Contact Us</h2>
+
+    <form action="#" method="post" aria-labelledby="contactFormTitle">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required aria-required="true">
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required aria-required="true">
+        </div>
+
+        <div>
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" aria-required="true">
+                <option value="">Select a topic</option>
+                <option value="feedback">Feedback</option>
+                <option value="question">Question</option>
+                <option value="suggestion">Suggestion</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required
+                aria-required="true"></textarea>
+        </div>
+        <div>
+            <fieldset>
+                <legend>Subscribe to our newsletter:</legend>
+                <input type="radio" id="subscribe-yes" name="subscribe" value="yes">
+                <label for="subscribe-yes">Yes</label>
+
+                <input type="radio" id="subscribe-no" name="subscribe" value="no" checked>
+                <label for="subscribe-no">No</label>
+            </fieldset>
+        </div>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <style>
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        form div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+    </form>
+
+    <style>
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        form div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <h2>Newsletter Signup</h2>
+    <p>Stay updated with the latest news from the Pamir Mountains and nature adventures!</p>
+
+    <form action="#" method="post" aria-labelledby="newsletterForm">
+        <div>
+            <label for="newsletter-name">Name:</label>
+            <input type="text" id="newsletter-name" name="name" placeholder="Your Name" required aria-required="true">
+        </div>
+
+        <div>
+            <label for="newsletter-email">Email:</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Your Email" required
+                aria-required="true">
+        </div>
+
+        <button type="submit">Subscribe</button>
+    </form>
+
+    <style>
+        form {
+            max-width: 400px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        form div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <h2>Follow Us on Social Media</h2>
+
+    <p>
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+    </p>
+
+    <footer>
+        <p>&copy; 2025 My Nature Website. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

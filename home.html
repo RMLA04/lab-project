@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 10px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+            border-radius: 4px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            background-color: #e6f2ff;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Default background color */
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        figure {
+            margin: 0;
+            flex: 1 1 200px;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: #333;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .gallery {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Media query for devices smaller than 600px */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Nature Website</h1>
+        <p>Sharing my love for the natural world</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="about.html">About </a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <br>
+    <label for="places">Choose your favorite place in nature:</label>
+    <select id="places" name="places">
+        <option value="mountains">Mountains</option>
+        <option value="river">River</option>
+        <option value="forest">Forest</option>
+        <option value="beach">Beach</option>
+        <option value="park">Park</option>
+    </select>
+    <br>
+    <br>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Nature Preferences</legend>
+
+            <label>Activities You Enjoy:</label><br>
+            <input type="checkbox" id="hiking" name="activities" value="hiking">
+            <label for="hiking">Hiking</label><br>
+            <input type="checkbox" id="photography" name="activities" value="photography">
+            <label for="photography">Photography</label><br>
+            <input type="checkbox" id="reading" name="activities" value="reading">
+            <label for="reading">Reading</label><br>
+            <input type="checkbox" id="relaxing" name="activities" value="relaxing">
+            <label for="relaxing">Relaxing</label>
+        </fieldset>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <h2>Canvas Example: Sun in the Sky</h2>
+    <p>Here’s a simple drawing of the sun using the canvas element:</p>
+
+    <canvas id="natureCanvas" width="300" height="200" style="border:1px solid #ccc;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("natureCanvas");
+        const ctx = canvas.getContext("2d");
+
+        // Draw the sun (circle)
+        ctx.beginPath();
+        ctx.arc(150, 100, 50, 0, Math.PI * 2, false); // x=150, y=100, radius=50
+        ctx.fillStyle = "gold";
+        ctx.fill();
+        ctx.strokeStyle = "orange";
+        ctx.stroke();
+        ctx.closePath();
+
+        // Draw rays
+        for (let i = 0; i < 360; i += 30) {
+            const angle = i * Math.PI / 180;
+            const x1 = 150 + Math.cos(angle) * 50;
+            const y1 = 100 + Math.sin(angle) * 50;
+            const x2 = 150 + Math.cos(angle) * 70;
+            const y2 = 100 + Math.sin(angle) * 70;
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+        }
+    </script>
+
+    <style>
+        canvas {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+    </style>
+
+    <hr>
+    <h2>Plant Growth Progress</h2>
+    <p>Follow the growth of our Pamir garden plants:</p>
+
+    <progress id="plantProgress" value="40" max="100"></progress>
+    <span id="progressText">40%</span>
+
+    <br><br>
+    <button onclick="increaseProgress()">Grow More</button>
+
+    <script>
+        const progress = document.getElementById('plantProgress');
+        const progressText = document.getElementById('progressText');
+
+        function increaseProgress() {
+            if (progress.value < progress.max) {
+                progress.value += 10;  // increase progress by 10%
+                progressText.textContent = progress.value + '%';
+            }
+        }
+    </script>
+
+    <style>
+        progress {
+            width: 100%;
+            height: 25px;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+
+
+    <h2>Follow Us on Social Media</h2>
+
+    <p>
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+    </p>
+
+    <footer>
+        <p>&copy; 2025 My Nature Website. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
